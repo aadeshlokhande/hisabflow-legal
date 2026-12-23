@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HisabFlow — Privacy Policy</title>
+<meta name="description" content="Privacy policy for HisabFlow, an offline-first personal expense manager and group bill splitter by Code.Karoo.">
+<style>
+  :root{--bg:#07130d;--card:#0d2016;--text:#e8f5ec;--muted:#a7c4b2;--accent:#a3e635;--border:#1d3a28}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+  h1{font-size:2rem;margin:0 0 4px} h2{font-size:1.2rem;margin:32px 0 8px;color:var(--accent)}
+  p,li{color:var(--text)} .muted{color:var(--muted)} a{color:var(--accent)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 24px;margin:24px 0}
+  ul{padding-left:20px} footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>HisabFlow — Privacy Policy</h1>
+  <p class="muted">Developer: Code.Karoo &middot; App: HisabFlow (com.hisabflow.hisab_flow)<br>
+  Effective date: 23 December 2026 &middot; Last updated: 23 December 2026</p>
+
+  <div class="card">
+    <strong>The short version:</strong> HisabFlow is offline-first. Your expenses, groups and
+    settlements are stored on your device. We do not run a server that collects your financial
+    data, we do not sell your data, and the app never asks for bank logins, SMS access or contacts.
+    An account is optional and is used only if you choose Google Drive backup.
+  </div>
+
+  <h2>1. Data stored on your device</h2>
+  <p>The following stays in the app's local database on your phone and is not sent to us:</p>
+  <ul>
+    <li>Personal income and expense entries, categories, notes and dates</li>
+    <li>Groups, group expenses, splits, settlements, and the names and optional UPI IDs of group members that you enter</li>
+    <li>App preferences such as theme, currency and onboarding state</li>
+    <li>Your app PIN, stored only as a salted hash in the device's secure storage. Fingerprint/biometric unlock is handled by Android itself; we never receive or store your biometric data.</li>
+  </ul>
+
+  <h2>2. Optional Google Sign-In and Drive backup</h2>
+  <p>You can use HisabFlow fully offline with no account. If you choose to sign in with Google
+  (Firebase Authentication), Google provides us your email address and basic profile information
+  for account identification. If you then tap Backup, a copy of your local database is uploaded to
+  the hidden <em>appDataFolder</em> of <strong>your own</strong> Google Drive, which only HisabFlow
+  can access. We cannot read your Drive backup. Restoring downloads that file back to your device.
+  You can delete this account and backup at any time — see
+  <a href="delete-account.html">Delete your HisabFlow account</a>.</p>
+
+  <h2>3. Advertising</h2>
+  <p>HisabFlow shows native ads through Google AdMob. The Google Mobile Ads SDK may collect and
+  share device identifiers (including the Android advertising ID), IP address, and ad interaction
+  data with Google to serve and measure ads, as described in
+  <a href="https://policies.google.com/technologies/ads" rel="noopener">Google's advertising policies</a>.
+  You can reset or delete your advertising ID in your Android settings.</p>
+
+  <h2>4. Sharing you initiate</h2>
+  <p>When you tap Share or Settle, HisabFlow hands a summary to the app you choose (for example
+  WhatsApp or a UPI app such as Google Pay, PhonePe or Paytm). HisabFlow does not process payments
+  and does not receive your bank or UPI credentials. What those apps do with the information is
+  governed by their own privacy policies.</p>
+
+  <h2>5. Permissions</h2>
+  <ul>
+    <li><strong>Internet</strong> — for optional sign-in, Drive backup and ads.</li>
+    <li><strong>Biometric</strong> — for the optional fingerprint app lock.</li>
+  </ul>
+  <p>HisabFlow does not request access to your contacts, SMS, call logs, location, camera or files.</p>
+
+  <h2>6. Data retention and deletion</h2>
+  <p>On-device data remains until you delete it in the app, clear the app's storage, or uninstall
+  the app. If you created an account, you can delete it and its associated data from inside the app
+  (Settings &rarr; Delete account) or by following the steps on our
+  <a href="delete-account.html">account deletion page</a>. Deletion removes your Firebase account
+  and your Google Drive backup. We do not retain copies of your expense data on our own servers,
+  because we do not operate such servers.</p>
+
+  <h2>7. Children</h2>
+  <p>HisabFlow is intended for users aged 18 and over and is not directed at children.</p>
+
+  <h2>8. Security</h2>
+  <p>Data sent over the network (sign-in, backup, ads) is encrypted in transit using HTTPS/TLS.
+  On-device data is protected by Android's app sandbox, and you can add a PIN or biometric lock
+  inside the app.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new
+  "Last updated" date.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about privacy or your data: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></p>
+
+  <footer>HisabFlow by Code.Karoo &middot; <a href="delete-account.html">Delete your account</a></footer>
+</main>
+</body>
+</html>
